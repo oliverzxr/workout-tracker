@@ -1,0 +1,40 @@
+@layer tokens {
+  :root {
+    color-scheme: dark;
+    --bg: #000000;
+    --panel: #101416;
+    --well: #0a0d0e;
+    --field: #171c1e;
+    --hover: #202628;
+    --line: #272e30;
+    --border: #424e50;
+    --text: #edf2f1;
+    --muted: #a8b3b3;
+    --quiet: #8d9a9a;
+    --accent: #8ce2d0;
+    --accent-pressed: #a8efdf;
+    --accent-surface: #142623;
+    --accent-line: #315d55;
+    --on-accent: #081413;
+    --warning: #edce95;
+    --warning-surface: #262116;
+    --danger: #ffb6b3;
+    --danger-surface: #291b1c;
+    --font: "Inter", system-ui, sans-serif;
+    --measure: 1040px;
+    --measure-editor: 1060px;
+    --radius-small: 7px;
+    --radius: 11px;
+    --radius-large: 16px;
+    --tap: 44px;
+    --nav-height: 60px;
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-top: env(safe-area-inset-top, 0px);
+    --space-1: .25rem;
+    --space-2: .5rem;
+    --space-3: .75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+  }
+}
