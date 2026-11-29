@@ -15,7 +15,7 @@ export function History({ workouts, detail }: { workouts: Workout[]; detail: (va
   return <>
     <Title heading={t.history.heading} />
     {months.size ? [...months].map(([month, entries]) => <section className="history-group" key={month}>
-      <header className="history-month"><h2>{month.charAt(0).toLocaleUpperCase(locale) + month.slice(1)}</h2><span>{countLabel(entries.length, t.home.free.split(' ')[0]!, t.home.sessions)}</span></header>
+      <header className="history-month"><h2>{month.charAt(0).toLocaleUpperCase(locale) + month.slice(1)}</h2><span>{countLabel(entries.length, t.history.session, t.home.sessions)}</span></header>
       <div className="list">{entries.map(workout => {
         const start = new Date(workout.startedAt);
         const duration = Math.round((Date.parse(workout.finishedAt) - +start) / 60_000);

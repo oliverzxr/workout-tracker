@@ -30,7 +30,7 @@ export const t = {
     week: 'Esta semana', dailySets: 'Séries válidas por dia', sessions: 'Treinos', quick: 'Suas rotinas', allRoutines: 'Ver rotinas',
     noRoutines: 'Crie uma rotina para começar com seus exercícios e séries planejados.',
     createRoutine: 'Criar rotina', recent: 'Último treino', seeHistory: 'Ver histórico',
-    noRecent: 'Seu primeiro treino aparecerá aqui.', startRoutine: 'Iniciar rotina',
+    noRecent: 'Finalize um treino para consultar os detalhes aqui.', startRoutine: 'Iniciar rotina',
     openRoutine: 'Escolher rotina', draftHint: 'Continue da última série registrada.',
     pendingSet: 'série pendente', pendingSets: 'séries pendentes',
     trainingDay: 'Treino registrado', restDay: 'Sem treino registrado',

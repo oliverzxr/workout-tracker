@@ -4,13 +4,13 @@ Aplicação de musculação em português brasileiro com React e TypeScript. Pla
 
 [**Experimentar o treino demonstrativo**](https://oliverzxr.github.io/workout-tracker/demo.html?state=active#/treino) · [Abrir a PWA](https://oliverzxr.github.io/workout-tracker/) · [Arquitetura](docs/arquitetura.md) · [Testes](docs/validacao-rc.md)
 
-![Treino ativo em desktop](docs/screenshots/rc/desktop-treino-ativo.png)
+![Treino ativo em celular](docs/screenshots/rc/mobile-treino-ativo.png)
 
 **Treinamento implementado** inclui rotinas, 76 exercícios, séries válidas e de aquecimento, carga, repetições, RIR, descanso, histórico editável, recordes, gráficos, backup JSON e exportação CSV. A demo usa dados em memória e reinicia ao recarregar.
 
 **Experimental** em [outra branch](https://github.com/oliverzxr/workout-tracker/tree/codex/fitness-platform), nutrição e medidas corporais usam IndexedDB. A busca Open Food Facts exige um adaptador de servidor. **Planejado** inclui autenticação, sincronização e integrações de saúde.
 
-React, TypeScript estrito e Vite compõem a interface. O domínio e o contrato de persistência são separados da UI. O IndexedDB guarda uma revisão junto dos dados para detectar conflitos entre abas. O service worker fornece acesso offline após o primeiro carregamento. A CI executa lint, testes de domínio, build e fluxos em Chromium e WebKit. [CI da candidata](https://github.com/oliverzxr/workout-tracker/actions/runs/46026400928)
+React, TypeScript estrito e Vite compõem a interface. O domínio e o contrato de persistência são separados da UI. O IndexedDB guarda uma revisão junto dos dados para detectar conflitos entre abas. O cronômetro calcula o tempo restante a partir do horário de término. O service worker fornece acesso offline após o primeiro carregamento. A CI executa lint, testes de domínio, build e fluxos em Chromium e WebKit. [CI da candidata](https://github.com/oliverzxr/workout-tracker/actions/runs/46026400928)
 
 Os dados ficam no navegador, vinculados ao endereço e perfil. Exporte backups antes de trocar de dispositivo ou limpar os dados. A instalação em iPhone físico ainda precisa ser verificada.
 

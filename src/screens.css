@@ -22,7 +22,9 @@
   .button.secondary:hover:not(:disabled) { border-color: var(--border); }
   .button:active, .check-set:active { transform: scale(.98); }
   .demo-note { margin: 0 0 .5rem; color: var(--quiet); font-size: .7rem; font-weight: 500; }
-  .empty { padding: .85rem 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; }
+  .empty { gap: .7rem; padding: 1rem 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; }
+  .empty strong { color: var(--text); font-weight: 600; }
+  .empty p { max-width: 38ch; line-height: 1.5; }
   .list-row { min-height: 56px; padding-inline: .2rem; }
   .row-content strong { font-size: .95rem; font-weight: 600; }
   .row-content small { font-size: .76rem; }
@@ -33,16 +35,18 @@
   @keyframes loading-turn { to { transform: rotate(1turn); } }
 
   .home-layout { display: grid; gap: 1.4rem; }
+  .home-title p { margin: 0 0 .35rem; color: var(--muted); }
   .home-title p::first-letter { text-transform: capitalize; }
+  .home-title h1 { font-size: clamp(1.7rem, 3.4vw, 2.2rem); }
   .session-start { display: grid; gap: .6rem; }
   .session-caption { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .25rem .65rem; padding-bottom: .15rem; }
   .session-caption p { color: var(--muted); font-size: .78rem; }
   .session-actions { display: grid; grid-template-columns: minmax(0, 1.35fr) auto; align-items: stretch; gap: .43rem; }
   .session-actions > :only-child { grid-column: 1 / -1; }
   .session-actions .button { min-height: 47px; padding-inline: .6rem; }
-  .session-actions .session-launch { gap: .5rem; }
+  .session-actions .session-launch { gap: .6rem; min-height: 50px; }
   .home-week .section-head { margin-bottom: .62rem; }
-  .week-totals { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1fr) minmax(0,1.35fr); gap: .25rem; padding-block: .57rem .4rem; border-top: 1px solid var(--line); }
+  .week-totals { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1fr) minmax(0,1.35fr); gap: .25rem; padding-block: .8rem .55rem; border-top: 1px solid var(--line); }
   .week-totals > span { display: grid; align-content: start; gap: .11rem; color: var(--muted); font-size: .72rem; }
   .week-totals strong { color: var(--text); font-size: clamp(1.24rem,5vw,1.86rem); font-weight: 650; line-height: 1.08; letter-spacing: -.055em; font-variant-numeric: tabular-nums; }
   .week-totals strong, .summary strong, .records strong { overflow-wrap: anywhere; }
@@ -57,7 +61,8 @@
   .attendance li[data-trained="true"] .attendance-plot span { background: var(--accent); }
   .attendance li[aria-current="date"] .attendance-plot { border-bottom-color: var(--accent-line); }
   .home-routines .section-head, .home-recent .section-head { border-bottom: 1px solid var(--line); }
-  .start-icon { color: var(--accent); background: transparent; }
+  .start-icon { color: var(--accent); background: var(--accent-surface); }
+  .home-list .list-row { min-height: 64px; }
   .recent-entry { align-items: start; padding-top: .78rem; }
   .recent-entry .recent-sets { margin-top: .36rem; color: var(--accent); }
   .recent-entry > svg { color: var(--quiet); }
@@ -90,10 +95,12 @@
   .history-month > span { font-size: .74rem; }
   .history-row { gap: .78rem; }
   .history-date { display: grid; flex: none; justify-items: center; min-width: 34px; font-size: 1.14rem; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; }
-  .history-date small { color: var(--muted); font-size: .69rem; font-weight: 500; }
+  .history-date small { color: var(--muted); font-size: .72rem; font-weight: 500; }
   .history-count { font-size: .85rem; font-weight: 600; font-variant-numeric: tabular-nums; text-align: end; }
   .history-count small { display: block; color: var(--muted); font-size: .69rem; font-weight: 400; }
-  .history-row > svg { color: var(--quiet); }
+  .history-row > svg { color: var(--quiet); transition: transform .15s, color .15s; }
+  .history-row:hover > svg, .history-row:focus-visible > svg { color: var(--accent); transform: translateX(3px); }
+  .history-row .row-content small { margin-top: .12rem; }
   .detail-summary { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .detail-exercises { display: grid; gap: .85rem; margin-block: 1rem; }
 

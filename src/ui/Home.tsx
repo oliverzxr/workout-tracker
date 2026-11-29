@@ -49,7 +49,7 @@ export function Home({ data, start, resume, routines, create, history, detail }:
   const draft = data.draft;
   const pending = draft?.exercises.flatMap(exercise => exercise.sets).filter(set => !set.completed).length;
   return <>
-    <header className="page-title home-title"><div><h1>{t.home.heading}</h1><p>{dayLabel.format(now)}</p></div></header>
+    <header className="page-title home-title"><div><p>{dayLabel.format(now)}</p><h1>{t.home.heading}</h1></div></header>
     <div className="home-layout">
       <section className="session-start" aria-label={draft ? t.home.resume : t.home.start}>
         {draft && <div className="session-caption"><h2>{draft.name || t.home.free}</h2>
